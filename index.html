@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BioEnergy — Waste to Bio-CNG</title>
+  <meta name="description" content="Organik atıklardan biyometan (Bio-CNG), elektrik/ısı ve organik gübre üreten döngüsel enerji girişimi." />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#101a2f; --text:#e8eefc; --muted:#b9c3de; --line:rgba(255,255,255,.10);
+      --accent1:#7ee787; --accent2:#5db8ff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;
+      color:var(--text);
+      background:radial-gradient(900px 500px at 18% 0%, #1a2a52 0%, var(--bg) 60%);
+    }
+    a{color:inherit}
+    .wrap{max-width:1040px;margin:0 auto;padding:28px 18px 80px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{
+      width:40px;height:40px;border-radius:14px;
+      background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      box-shadow:0 14px 36px rgba(93,184,255,.22);
+      flex:0 0 auto;
+    }
+    .brand b{letter-spacing:.2px}
+    .brand small{color:var(--muted)}
+    nav{display:flex;gap:14px;font-size:14px;color:var(--muted);flex-wrap:wrap;justify-content:flex-end}
+    nav a{text-decoration:none;opacity:.9}
+    nav a:hover{opacity:1;text-decoration:underline}
+    .card{
+      background:rgba(16,26,47,.78);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:20px;
+      backdrop-filter: blur(8px);
+    }
+    .hero{margin-top:26px;display:grid;grid-template-columns:1.25fr .75fr;gap:14px;align-items:stretch}
+    h1{margin:0 0 10px;font-size:40px;line-height:1.08}
+    .sub{margin:0 0 16px;color:var(--muted);font-size:16px;line-height:1.6}
+    .pillrow{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+    .pill{
+      padding:7px 10px;border-radius:999px;
+      border:1px solid var(--line); color:var(--muted); font-size:12px;
+      background:rgba(15,23,42,.55)
+    }
+    .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      padding:11px 14px;border-radius:12px;border:1px solid var(--line);
+      text-decoration:none;font-weight:650;
+    }
+    .btn.primary{
+      background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      color:#081022;border:none;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+    .kpi{
+      border:1px solid var(--line);border-radius:14px;padding:12px;
+      background:rgba(15,23,42,.45)
+    }
+    .kpi b{display:block;font-size:16px;margin-bottom:2px}
+    .kpi span{display:block;color:var(--muted);font-size:12px;line-height:1.35}
+    section{margin-top:14px}
+    h2{margin:0 0 10px;font-size:22px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .box{
+      background:rgba(15,23,42,.5);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px;
+    }
+    .box h3{margin:0 0 6px;font-size:16px}
+    .box p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+    ul.clean{margin:0;padding-left:18px;color:var(--muted);line-height:1.6}
+    .note{color:var(--muted);font-size:13px;line-height:1.6;margin:0}
+    .tag{
+      display:inline-block;margin-top:10px;
+      font-size:12px;color:var(--muted);
+      border:1px solid var(--line);border-radius:999px;padding:6px 10px;
+      background:rgba(15,23,42,.45)
+    }
+    .footer{
+      margin-top:20px;padding-top:16px;border-top:1px solid var(--line);
+      display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;
+      color:var(--muted);font-size:13px;
+    }
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      h1{font-size:34px}
+      nav{justify-content:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <b>BioEnergy</b><br/>
+          <small>Waste → Biomethane (Bio-CNG) • Power/Heat • Fertilizer</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#problem">Problem</a>
+        <a href="#solution">Çözüm</a>
+        <a href="#how">Nasıl çalışır?</a>
+        <a href="#go-to-market">Müşteriler</a>
+        <a href="#ask">Yatırım</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Atığı yakıta çeviren<br/>döngüsel enerji modeli.</h1>
+        <p class="sub">
+          BioEnergy; restoran, hane ve tarımsal kaynaklı organik atıkları işleyerek
+          <b>biyogaz</b> üretir, gazı arıtarak <b>%95+ biyometan</b> elde eder ve
+          bunu <b>Bio-CNG</b> olarak araç yakıtına dönüştürür.
+          Yan ürün olarak <b>elektrik/ısı</b> ve <b>organik gübre</b> üretir.
+        </p>
+
+        <div class="pillrow">
+          <span class="pill">Aşama: Fikir / Pre-pilot</span>
+          <span class="pill">Çoklu gelir</span>
+          <span class="pill">Döngüsel ekonomi</span>
+          <span class="pill">Azerbaycan’da ölçekleme fırsatı</span>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="#contact">İletişime geç</a>
+          <a class="btn" href="#ask">Yatırım/Partnerlik</a>
+          <a class="btn" href="#go-to-market">Toplama modeli</a>
+        </div>
+
+        <span class="tag">Kurucu: İlkin Gahramanov — ADNSU, Proses Otomasyonu (4. sınıf)</span>
+      </div>
+
+      <aside class="card">
+        <h2 style="margin:0 0 10px">Ürün Çıkışları</h2>
+        <div class="kpis">
+          <div class="kpi">
+            <b>Bio-CNG</b>
+            <span>%95+ biyometan arıtma<br/>200–250 bar sıkıştırma</span>
+          </div>
+          <div class="kpi">
+            <b>Elektrik/Isı</b>
+            <span>CHP ile verimli üretim<br/>satış veya iç kullanım</span>
+          </div>
+          <div class="kpi">
+            <b>Organik gübre</b>
+            <span>Katı + sıvı digestat<br/>tarım ve sera için</span>
+          </div>
+          <div class="kpi">
+            <b>Atık hizmeti</b>
+            <span>Toplama & sözleşme modeli<br/>maliyetleri azaltır</span>
+          </div>
+        </div>
+        <p class="note" style="margin-top:12px">
+          BioEnergy, “atık maliyeti”ni “enerji geliri”ne dönüştürerek belediyeler,
+          işletmeler ve tarım için ölçülebilir fayda üretmeyi hedefler.
+        </p>
+      </aside>
+    </section>
+
+    <section id="problem" class="card">
+      <h2>Problem</h2>
+      <div class="grid3">
+        <div class="box">
+          <h3>Organik atık yükü</h3>
+          <p>Restoran, hane ve tarımsal atıklar değerlendirilmeden bertaraf ediliyor.</p>
+        </div>
+        <div class="box">
+          <h3>Metan emisyonu</h3>
+          <p>Kontrolsüz metan salımı iklim etkisini artırır; enerjiye dönüştürülebilir.</p>
+        </div>
+        <div class="box">
+          <h3>Yakıt/enerji maliyeti</h3>
+          <p>Filolar ve işletmeler için maliyet yükseliyor; yerli ve temiz alternatif şart.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="grid2">
+      <div class="card">
+        <h2>Çözüm</h2>
+        <p class="sub" style="margin:0">
+          BioEnergy; organik atıkları işleyerek <b>yakıt (Bio-CNG)</b>, <b>enerji (elektrik/ısı)</b> ve
+          <b>tarımsal değer (organik gübre)</b> üreten çoklu çıkışlı bir döngüsel ekonomi modelidir.
+        </p>
+        <div class="pillrow" style="margin-top:14px">
+          <span class="pill">Kanıtlanmış teknoloji yaklaşımı</span>
+          <span class="pill">Düşük teknik risk</span>
+          <span class="pill">Yerel kaynak (atık)</span>
+        </div>
+      </div>
+
+      <div id="how" class="card">
+        <h2>Nasıl çalışır?</h2>
+        <ul class="clean">
+          <li>Atık toplama & ön işlem (ayırma/parçalama)</li>
+          <li>Anaerobik sindirim → biyogaz + digestat</li>
+          <li>Gaz arıtma: CO₂ / H₂S / nem giderimi → %95+ biyometan</li>
+          <li>Sıkıştırma: 200–250 bar → Bio-CNG</li>
+          <li>Digestat işleme → katı & sıvı organik gübre</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="go-to-market" class="card">
+      <h2>Müşteriler & Atık Toplama Stratejisi</h2>
+      <p class="sub" style="margin:0 0 12px">
+        İlk büyüme, düzenli organik atık üreten noktalardan başlar ve kademeli genişler.
+        Rekabet yerine iş birliğiyle ekosistemin yükünü azaltan bir model kuruyoruz:
+      </p>
+      <div class="grid2">
+        <div class="box">
+          <h3>1) Restoranlar & işletmeler</h3>
+          <p>Düzenli organik atık kaynağı için sözleşmeler: daha temiz toplama, daha düşük bertaraf yükü.</p>
+        </div>
+        <div class="box">
+          <h3>2) Hane / site / mahalle (belediye iş birliği)</h3>
+          <p>Ayrıştırılmış organik atık toplama programı: belediye maliyeti düşer, besleme akışı oluşur.</p>
+        </div>
+        <div class="box">
+          <h3>3) Mevcut atık toplama şirketleriyle entegrasyon</h3>
+          <p>Ortaklık modeli: operatörlerin işini azaltır, organiği değer zincirine sokar.</p>
+        </div>
+        <div class="box">
+          <h3>4) Tarımsal & hayvansal atıklar + çiftlikler</h3>
+          <p>Gübre ve tarımsal atıklarla verim; digestat ile çiftçiye geri dönen organik gübre değeri.</p>
+        </div>
+      </div>
+      <p class="note" style="margin-top:12px">
+        Bu yaklaşım, atık toplama sistemini “yerinden etmek” yerine güçlendirir ve ilk pilot için sürdürülebilir tedarik sağlar.
+      </p>
+    </section>
+
+    <section id="ask" class="card">
+      <h2>Yatırım / Partnerlik (ASK)</h2>
+      <div class="grid2">
+        <div class="box">
+          <h3>Aradığımız destek</h3>
+          <ul class="clean">
+            <li><b>Pre-seed yatırım:</b> <b>$30,000–$40,000</b> (pilot hazırlığı ve doğrulama)</li>
+            <li><b>Mentorluk:</b> cleantech iş modeli, regülasyon, satış ve ortaklıklar</li>
+            <li><b>Ekipman/teknoloji:</b> arıtma (upgrading), kompresör, depolama, otomasyon</li>
+            <li><b>Stratejik bağlantılar:</b> belediye/filo/operatör erişimi ve ilk anlaşmalar</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Use of funds (özet)</h3>
+          <ul class="clean">
+            <li>Pilot sistem mühendisliği ve tasarım</li>
+            <li>Upgrading & compression fizibilitesi (biyometan → CNG)</li>
+            <li>Atık tedarik anlaşmaları (restoran, hane, çiftlik)</li>
+            <li>Emniyet, otomasyon ve regülasyon hazırlığı</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note" style="margin-top:10px">
+        Not: Pilot lokasyon ve kapasite, ilk tedarik görüşmelerine göre netleştirilecektir.
+      </p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>İletişim</h2>
+      <p class="sub" style="margin:0 0 10px">
+        Pitch deck ve pilot plan taslağını paylaşabilirim. Görüşme için:
+      </p>
+      <p style="margin:0;line-height:1.8">
+        <b>İlkin Gahramanov</b><br/>
+        Email: <a href="mailto:qhrmanovilkin7@gmail.com">qhrmanovilkin7@gmail.com</a>
+      </p>
+    </section>
+
+    <div class="footer">
+      <span>© <span id="y"></span> BioEnergy</span>
+      <span>Azerbaycan’da organik atıktan Bio-CNG ve enerji üretimi</span>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
